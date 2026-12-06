@@ -1,0 +1,4 @@
+notify.env
+*.parquet
+*.part
+*.log

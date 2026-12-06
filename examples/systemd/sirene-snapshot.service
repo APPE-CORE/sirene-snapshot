@@ -1,0 +1,11 @@
+[Unit]
+Description=Download the monthly Sirene Parquet snapshot
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=sirene
+Environment=SIRENE_DEST=/srv/data/sirene
+ExecStart=/opt/sirene-snapshot/sirene-snapshot.sh
+Nice=10
